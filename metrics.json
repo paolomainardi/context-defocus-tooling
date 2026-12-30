@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-29T14:38:41.888461+00:00",
+  "updated": "2026-12-30T13:45:19.400510+00:00",
   "tools": {
     "rtk": {
-      "stars": 91653,
+      "stars": 91813,
       "lastRelease": "2026-12-16",
       "contributors": 233
     },
     "lean-ctx": {
-      "stars": 4104,
+      "stars": 4107,
       "lastRelease": "2026-12-28",
       "contributors": 62
     },
     "Headroom": {
-      "stars": 82728,
+      "stars": 82796,
       "lastRelease": "2026-12-09",
-      "contributors": 433
+      "contributors": 445
     },
     "Context Mode": {
-      "stars": 45143,
+      "stars": 45286,
       "lastRelease": "2026-12-25",
       "contributors": 109
     },
@@ -27,12 +27,12 @@
       "contributors": 8
     },
     "Serena": {
-      "stars": 32610,
+      "stars": 32634,
       "lastRelease": "2026-10-19",
       "contributors": 292
     },
     "CodeGraph": {
-      "stars": 81419,
+      "stars": 81486,
       "lastRelease": "2026-11-30",
       "contributors": 57
     },
@@ -42,14 +42,14 @@
       "contributors": 14
     },
     "GitNexus": {
-      "stars": 49335,
+      "stars": 49347,
       "lastRelease": "2026-09-12",
-      "contributors": 319
+      "contributors": 320
     },
     "code-review-graph": {
-      "stars": 33325,
+      "stars": 33333,
       "lastRelease": "2026-12-15",
-      "contributors": 196
+      "contributors": 195
     },
     "tokensave": {
       "stars": 36,
@@ -57,7 +57,7 @@
       "contributors": 1
     },
     "Claude Context": {
-      "stars": 12804,
+      "stars": 12800,
       "lastRelease": "2026-11-24",
       "contributors": 28
     },
@@ -67,7 +67,7 @@
       "contributors": 4
     },
     "Semble": {
-      "stars": 6601,
+      "stars": 6603,
       "lastRelease": "2026-12-15",
       "contributors": 16
     },
@@ -77,7 +77,7 @@
       "contributors": 9
     },
     "Caveman": {
-      "stars": 129391,
+      "stars": 129556,
       "lastRelease": "2026-11-30",
       "contributors": 116
     },
@@ -87,32 +87,32 @@
       "contributors": 2
     },
     "claude-token-efficient": {
-      "stars": 6388,
+      "stars": 6398,
       "lastRelease": "2026-12-21",
       "contributors": 6
     },
     "memsearch": {
-      "stars": 3132,
+      "stars": 3135,
       "lastRelease": "2026-12-24",
-      "contributors": 62
+      "contributors": 63
     },
     "ClaudeMem": {
-      "stars": 124510,
-      "lastRelease": "2026-12-29",
-      "contributors": 525
+      "stars": 124618,
+      "lastRelease": "2026-12-30",
+      "contributors": 533
     },
     "token-optimizer": {
-      "stars": 3424,
+      "stars": 3432,
       "lastRelease": "2026-12-24",
       "contributors": 26
     },
     "graphify": {
-      "stars": 166286,
-      "lastRelease": "2026-12-28",
-      "contributors": 487
+      "stars": 166918,
+      "lastRelease": "2026-12-29",
+      "contributors": 492
     },
     "sem": {
-      "stars": 3754,
+      "stars": 3758,
       "lastRelease": "2026-11-10",
       "contributors": 33
     }
